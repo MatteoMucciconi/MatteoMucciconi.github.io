@@ -10,7 +10,7 @@ permalink: /research/
   <h3 class="paper-title" onclick="toggleAbstract(this)">Skew column RSK dynamics and the box-ball system</h3>
   <p class="paper-authors">T. Imamura, M. Mucciconi, T. Sasamoto, T. Scrimshaw</p>
   <p class="paper-journal">
-    <a href="https://arxiv.org/abs/2601.05164" target="_blank">arXiv preprint</a>
+    <a href="https://arxiv.org/abs/2606.17525" target="_blank">arXiv preprint</a>
   </p>
   <div class="paper-abstract">
     <p>The Fomin local rules for Schensted column insertion can be seen as a two-lane box-ball system, in which a carrier moves particles forward or laterally.

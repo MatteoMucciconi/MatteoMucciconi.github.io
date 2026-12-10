@@ -37,6 +37,7 @@ plugins:
 
 header_pages:
   - research.markdown
+  - live-projects.markdown
   - travels.markdown
   - teaching.markdown
   - applets-list.markdown
